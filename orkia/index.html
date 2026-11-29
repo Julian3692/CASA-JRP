@@ -294,6 +294,11 @@
 .hero-meta{font-size:12px}
 .card-more-colors{font-size:11px}
 .icon-btn{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+/* Encabezado en computador (29 nov 2026): la regla de .icon-btn de arriba volvia visible el boton de menu del celular y el encabezado quedaba con 4 piezas en 3 columnas (logo cortado arriba e iconos en una segunda fila). Menu solo hasta 900 px; logo sin partir. */
+@media (min-width:901px){.menu-btn{display:none}}
+@media (min-width:721px){.brand-logo{white-space:nowrap}.header-inner{grid-template-columns:auto 1fr auto}.desktop-nav a{white-space:nowrap}}
+@media (min-width:721px) and (max-width:1100px){.brand-sub{display:none}.desktop-nav{gap:22px}.header-inner{padding:0 24px}}
+@media (min-width:721px) and (max-width:900px){.desktop-nav{display:none}.brand{justify-content:center}}
 .brand{min-height:44px;display:flex;align-items:center}
 .bottom-nav a{font-size:11px}
 .card-color-dot{position:relative}
